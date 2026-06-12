@@ -1,0 +1,7 @@
+# UniProt searched and thus the below is the outcome
+
+searching organism name: Bacillus subtilis
+
+UniProt Functional Annotation
+protein name: DSR anti-defense 1
+Function: Counteracts the defense-associated sirtuin 2 (DSR2) defense system of the host (PubMed:36192536, PubMed:38538592, PubMed:38555355, PubMed:38729958, PubMed:39039073). Inhibits the NADase activity of host DSR2 by competing with the tail tube protein that normally activates DSR2 (PubMed:38538592, PubMed:39039073)

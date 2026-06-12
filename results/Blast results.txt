@@ -1,0 +1,23 @@
+# BLAST was performed successfully, the xml file is in the folder itself.
+# Below are the top 5 best hits, these information present some of the highest similarities found with the source protein sequence.
+
+Top 5 BLAST hits:
+Match: pdb|1SED|A Chain A, Hypothetical protein yhaI [Bacillus subtilis] >pdb|1SED|B Chain B, Hypothetical protein yhaI [Bacillus subtilis] >pdb|1SED|C Chain C, Hypothetical protein yhaI [Bacillus subtilis]
+E-value: 1.67017e-78
+identity: 117/117
+----------------------------------------
+Match: ref|WP_009966921.1| MULTISPECIES: YhaI family protein [Bacillus] >ref|NP_388879.1| conserved protein of unknown function [Bacillus subtilis subsp. subtilis str. 168] >sp|O07517.1| RecName: Full=Uncharacterized protein YhaI [Bacillus subtilis subsp. subtilis str. 168] >gb|AGA24348.1| Hypothetical protein YhaI [Bacillus subtilis subsp. subtilis str. BSP1] >gb|MBW4825960.1| YhaI family protein [Bacillaceae bacterium] >gb|MDP4102989.1| YhaI family protein [Bacillota bacterium] >gb|YCA39564.1| YhaI family protein [Bacillus sp. JZ78] >dbj|BAM49915.1| hypothetical protein BEST7613_0984 [Bacillus subtilis BEST7613]
+E-value: 8.65234e-75
+identity: 113/113
+----------------------------------------
+Match: ref|WP_046664067.1| MULTISPECIES: YhaI family protein [Bacillus] >gb|AOL28148.1| hypothetical protein BGM23_16665 [Bacillus sp. FJAT-14266] >gb|KKJ79827.1| uncharacterized protein YhaI [Bacillus subtilis] >gb|KOS72664.1| hypothetical protein AEA11_09500 [Bacillus subtilis] >gb|MDI6585732.1| YhaI family protein [Bacillus subtilis] >gb|MED1879394.1| YhaI family protein [Bacillus subtilis]
+E-value: 2.32388e-74
+identity: 112/113
+----------------------------------------
+Match: ref|WP_340958071.1| YhaI family protein [Bacillus sp. FSL K6-1234]
+E-value: 2.80066e-74
+identity: 112/113
+----------------------------------------
+Match: ref|WP_103804224.1| MULTISPECIES: YhaI family protein [Bacillus] >gb|MGC2837551.1| YhaI family protein [Bacillus subtilis] >gb|POX32361.1| hypothetical protein C3465_18100 [Bacillus sp. Ru63] >gb|UQZ51826.1| hypothetical protein C2H94_15680 [Bacillus subtilis] >gb|UQZ62488.1| hypothetical protein C2H95_08495 [Bacillus subtilis]
+E-value: 2.92638e-74
+identity: 112/113

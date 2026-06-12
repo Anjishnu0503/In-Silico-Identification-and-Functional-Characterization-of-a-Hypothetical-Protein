@@ -1,0 +1,13 @@
+# Hypothetical Protein details
+ID: 1SED_1|Chains
+sequence length: 117
+sequence: GHMDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFDGS
+description: 1SED_1|Chains A, B, C|Hypothetical protein yhaI|Bacillus subtilis (1423)
+amino acid composition: 7, 1, 10, 13, 7, 7, 4, 7, 7, 16, 6, 1, 1, 6, 4, 4, 4, 6, 0, 6
+molecular weight: 13644.49
+isoelectric point: 4.56
+instability index: 28.57
+GC Content: 52.17%
+AT content: 47.83%
+
+* Note that, the amino acid composition is in the sequence: A, C, D, E, F, G, H, I, K, L, M , N, P, Q, R, S, T, V, W, Y

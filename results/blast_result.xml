@@ -1,0 +1,1441 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.17.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>nr</BlastOutput_db>
+  <BlastOutput_query-ID>Query_5873743</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>117</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>10</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_5873743</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>117</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>pdb|1SED|A</Hit_id>
+  <Hit_def>Chain A, Hypothetical protein yhaI [Bacillus subtilis] &gt;pdb|1SED|B Chain B, Hypothetical protein yhaI [Bacillus subtilis] &gt;pdb|1SED|C Chain C, Hypothetical protein yhaI [Bacillus subtilis]</Hit_def>
+  <Hit_accession>1SED_A</Hit_accession>
+  <Hit_len>117</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>238.039</Hsp_bit-score>
+      <Hsp_score>606</Hsp_score>
+      <Hsp_evalue>1.67017e-78</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>117</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>117</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>117</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>117</Hsp_align-len>
+      <Hsp_qseq>GHMDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFDGS</Hsp_qseq>
+      <Hsp_hseq>GHMDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFDGS</Hsp_hseq>
+      <Hsp_midline>GHMDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFDGS</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>ref|WP_009966921.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;ref|NP_388879.1| conserved protein of unknown function [Bacillus subtilis subsp. subtilis str. 168] &gt;sp|O07517.1| RecName: Full=Uncharacterized protein YhaI [Bacillus subtilis subsp. subtilis str. 168] &gt;gb|AGA24348.1| Hypothetical protein YhaI [Bacillus subtilis subsp. subtilis str. BSP1] &gt;gb|MBW4825960.1| YhaI family protein [Bacillaceae bacterium] &gt;gb|MDP4102989.1| YhaI family protein [Bacillota bacterium] &gt;gb|YCA39564.1| YhaI family protein [Bacillus sp. JZ78] &gt;dbj|BAM49915.1| hypothetical protein BEST7613_0984 [Bacillus subtilis BEST7613]</Hit_def>
+  <Hit_accession>WP_009966921</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>228.409</Hsp_bit-score>
+      <Hsp_score>581</Hsp_score>
+      <Hsp_evalue>8.65234e-75</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>113</Hsp_identity>
+      <Hsp_positive>113</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>ref|WP_046664067.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|AOL28148.1| hypothetical protein BGM23_16665 [Bacillus sp. FJAT-14266] &gt;gb|KKJ79827.1| uncharacterized protein YhaI [Bacillus subtilis] &gt;gb|KOS72664.1| hypothetical protein AEA11_09500 [Bacillus subtilis] &gt;gb|MDI6585732.1| YhaI family protein [Bacillus subtilis] &gt;gb|MED1879394.1| YhaI family protein [Bacillus subtilis]</Hit_def>
+  <Hit_accession>WP_046664067</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>227.254</Hsp_bit-score>
+      <Hsp_score>578</Hsp_score>
+      <Hsp_evalue>2.32388e-74</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>113</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELTEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDEL+EELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>ref|WP_340958071.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus sp. FSL K6-1234]</Hit_def>
+  <Hit_accession>WP_340958071</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>227.254</Hsp_bit-score>
+      <Hsp_score>578</Hsp_score>
+      <Hsp_evalue>2.80066e-74</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>113</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSKELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELS+ELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>ref|WP_103804224.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MGC2837551.1| YhaI family protein [Bacillus subtilis] &gt;gb|POX32361.1| hypothetical protein C3465_18100 [Bacillus sp. Ru63] &gt;gb|UQZ51826.1| hypothetical protein C2H94_15680 [Bacillus subtilis] &gt;gb|UQZ62488.1| hypothetical protein C2H95_08495 [Bacillus subtilis]</Hit_def>
+  <Hit_accession>WP_103804224</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>227.254</Hsp_bit-score>
+      <Hsp_score>578</Hsp_score>
+      <Hsp_evalue>2.92638e-74</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>113</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELLEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQEL+EVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>gb|MHG7039100.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus subtilis]</Hit_def>
+  <Hit_accession>MHG7039100</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>226.868</Hsp_bit-score>
+      <Hsp_score>577</Hsp_score>
+      <Hsp_evalue>3.05774e-74</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>113</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYDQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALY+QGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>ref|WP_181216938.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MFB4365539.1| YhaI family protein [Bacillus sp. LR_6] &gt;gb|MGR3185584.1| YhaI family protein [Bacillus subtilis] &gt;gb|MHJ6035112.1| YhaI family protein [Bacillus subtilis] &gt;gb|MHQ9311758.1| YhaI family protein [Bacillus subtilis] &gt;gb|QOJ82856.1| YhaI family protein [Bacillus subtilis]</Hit_def>
+  <Hit_accession>WP_181216938</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>226.868</Hsp_bit-score>
+      <Hsp_score>577</Hsp_score>
+      <Hsp_evalue>3.37527e-74</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEAFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELME FIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>gb|MFG6670691.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus subtilis] &gt;gb|MHA4961843.1| YhaI family protein [Bacillus subtilis]</Hit_def>
+  <Hit_accession>MFG6670691</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>226.868</Hsp_bit-score>
+      <Hsp_score>577</Hsp_score>
+      <Hsp_evalue>3.60506e-74</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKTQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQK QGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>ref|WP_367147933.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus subtilis] &gt;gb|MEW5068838.1| YhaI family protein [Bacillus subtilis]</Hit_def>
+  <Hit_accession>WP_367147933</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>226.868</Hsp_bit-score>
+      <Hsp_score>577</Hsp_score>
+      <Hsp_evalue>3.60506e-74</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFTLYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIF LYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>ref|WP_033881416.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|KKB92794.1| hypothetical protein WB24_04015 [Bacillus sp. CMAA 1185] &gt;gb|AMK71624.1| hypothetical protein AWV81_05585 [Bacillus subtilis subsp. natto] &gt;gb|AOS67203.1| hypothetical protein A4A60_05830 [Bacillus subtilis] &gt;gb|API41325.1| hypothetical protein BSR08_01775 [Bacillus subtilis] &gt;gb|API95618.1| hypothetical protein BKP58_06740 [Bacillus subtilis]</Hit_def>
+  <Hit_accession>WP_033881416</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>226.483</Hsp_bit-score>
+      <Hsp_score>576</Hsp_score>
+      <Hsp_evalue>4.3447e-74</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYGLLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFY LLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>ref|WP_159376747.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus subtilis] &gt;gb|MCT6514325.1| YhaI family protein [Bacillus subtilis] &gt;gb|MCX4075806.1| YhaI family protein [Bacillus subtilis] &gt;gb|MEC0397850.1| YhaI family protein [Bacillus subtilis] &gt;gb|MEC0434978.1| YhaI family protein [Bacillus subtilis] &gt;gb|MEE5178683.1| YhaI family protein [Bacillus subtilis]</Hit_def>
+  <Hit_accession>WP_159376747</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>226.098</Hsp_bit-score>
+      <Hsp_score>575</Hsp_score>
+      <Hsp_evalue>6.31036e-74</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLGKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGL KEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>ref|WP_003239502.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|AMA51691.1| hypothetical protein AN935_05205 [Bacillus inaquosorum] &gt;gb|AWM16337.1| DUF1878 domain-containing protein [Bacillus inaquosorum] &gt;gb|ELS61182.1| hypothetical protein BSI_26440 [Bacillus inaquosorum KCTC 13429] &gt;gb|MBT2189941.1| DUF1878 family protein [Bacillus inaquosorum] &gt;gb|MBT3116694.1| YhaI family protein [Bacillus inaquosorum]</Hit_def>
+  <Hit_accession>WP_003239502</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>226.098</Hsp_bit-score>
+      <Hsp_score>575</Hsp_score>
+      <Hsp_evalue>7.12026e-74</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>ref|WP_268549539.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus subtilis] &gt;gb|XYN79557.1| YhaI family protein [Bacillus subtilis subsp. subtilis] &gt;gb|MCY9209110.1| YhaI family protein [Bacillus subtilis] &gt;gb|MEC2135470.1| YhaI family protein [Bacillus subtilis] &gt;gb|MED1807228.1| YhaI family protein [Bacillus subtilis] &gt;gb|MGF9750824.1| YhaI family protein [Bacillus subtilis]</Hit_def>
+  <Hit_accession>WP_268549539</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>225.713</Hsp_bit-score>
+      <Hsp_score>574</Hsp_score>
+      <Hsp_evalue>9.16531e-74</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELAIQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELA QKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>ref|WP_240849713.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus sp. 1006-3] &gt;gb|MCH4865511.1| YhaI family protein [Bacillus sp. 1006-3]</Hit_def>
+  <Hit_accession>WP_240849713</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>225.713</Hsp_bit-score>
+      <Hsp_score>574</Hsp_score>
+      <Hsp_evalue>1.00066e-73</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYGLLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQEMMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFY LLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQE+MEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>ref|WP_456270283.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [unclassified Bacillus (in: firmicutes)] &gt;gb|YCA25382.1| YhaI family protein [Bacillus sp. JZ109] &gt;gb|YCA29488.1| YhaI family protein [Bacillus sp. JZ76]</Hit_def>
+  <Hit_accession>WP_456270283</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>225.328</Hsp_bit-score>
+      <Hsp_score>573</Hsp_score>
+      <Hsp_evalue>1.30228e-73</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGHYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQG YQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>ref|WP_268315379.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY8071176.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY8137771.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY8239372.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY8275668.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY8386213.1| YhaI family protein [Bacillus inaquosorum]</Hit_def>
+  <Hit_accession>WP_268315379</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>225.328</Hsp_bit-score>
+      <Hsp_score>573</Hsp_score>
+      <Hsp_evalue>1.69481e-73</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>ref|WP_133488072.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MCE0740826.1| YhaI family protein [Bacillus sp. G16] &gt;gb|MCY7903241.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY7977972.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY8057110.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY8264487.1| YhaI family protein [Bacillus inaquosorum]</Hit_def>
+  <Hit_accession>WP_133488072</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>224.942</Hsp_bit-score>
+      <Hsp_score>572</Hsp_score>
+      <Hsp_evalue>1.93344e-73</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFINIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFI+IMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>ref|WP_268313042.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY7908360.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY8860294.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY8875903.1| YhaI family protein [Bacillus inaquosorum]</Hit_def>
+  <Hit_accession>WP_268313042</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>224.557</Hsp_bit-score>
+      <Hsp_score>571</Hsp_score>
+      <Hsp_evalue>2.62916e-73</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKKEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSK+EGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>ref|WP_161477112.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus subtilis]</Hit_def>
+  <Hit_accession>WP_161477112</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>224.557</Hsp_bit-score>
+      <Hsp_score>571</Hsp_score>
+      <Hsp_evalue>3.09976e-73</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEAFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELME FIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>ref|WP_019257944.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY7747646.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY8185364.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MCY8502314.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MED4649074.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|MED4792122.1| YhaI family protein [Bacillus inaquosorum]</Hit_def>
+  <Hit_accession>WP_019257944</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>223.787</Hsp_bit-score>
+      <Hsp_score>569</Hsp_score>
+      <Hsp_evalue>4.91536e-73</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>110</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFINIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFI+IMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>ref|WP_003224275.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|KFI04147.1| hypothetical protein JN25_01945 [Bacillus sp. BSC154] &gt;gb|TKJ15610.1| DUF1878 family protein [Bacillus subtilis] &gt;gb|ADM37062.1| hypothetical protein BSUW23_05045 [Bacillus spizizenii str. W23] &gt;gb|AJW86459.1| hypothetical protein BIS30_15690 [Bacillus spizizenii] &gt;gb|EFG91225.1| hypothetical protein BSU6633_14997 [Bacillus spizizenii ATCC 6633 = JCM 2499]</Hit_def>
+  <Hit_accession>WP_003224275</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>223.787</Hsp_bit-score>
+      <Hsp_score>569</Hsp_score>
+      <Hsp_evalue>6.83243e-73</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>110</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIKRLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRI+RLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>ref|WP_071576414.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MGQ9006740.1| YhaI family protein [Bacillus stercoris] &gt;gb|OIR62625.1| hypothetical protein BLL41_00630 [Bacillus sp. FMQ74]</Hit_def>
+  <Hit_accession>WP_071576414</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>223.402</Hsp_bit-score>
+      <Hsp_score>568</Hsp_score>
+      <Hsp_evalue>9.49716e-73</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMGHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSM HRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>ref|WP_251198996.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MCM2582507.1| YhaI family protein [Bacillus stercoris] &gt;gb|MGG7221883.1| YhaI family protein [Bacillus sp. ATD]</Hit_def>
+  <Hit_accession>WP_251198996</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>223.016</Hsp_bit-score>
+      <Hsp_score>567</Hsp_score>
+      <Hsp_evalue>1.23597e-72</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEKVMGICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VM ICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>ref|WP_368650326.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus inaquosorum] &gt;gb|MFL6977782.1| YhaI family protein [Bacillus inaquosorum] &gt;gb|XDK27935.1| YhaI family protein [Bacillus inaquosorum]</Hit_def>
+  <Hit_accession>WP_368650326</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>222.631</Hsp_bit-score>
+      <Hsp_score>566</Hsp_score>
+      <Hsp_evalue>1.5564e-72</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>110</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLGKEEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFINIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGL KEEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFI+IMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>ref|WP_014663397.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MGP3749504.1| YhaI family protein [Bacillus sp. 3A_MP1] &gt;gb|POO84498.1| DUF1878 domain-containing protein [Bacillus sp. MBGLi97] &gt;gb|AFI27634.1| YhaI [Bacillus sp. JS] &gt;gb|ASB60283.1| hypothetical protein CDO84_04530 [Bacillus sp. MD-5] &gt;gb|AUZ37929.1| DUF1878 domain-containing protein [Bacillus sp. MBGLi79]</Hit_def>
+  <Hit_accession>WP_014663397</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>222.631</Hsp_bit-score>
+      <Hsp_score>566</Hsp_score>
+      <Hsp_evalue>1.66236e-72</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEEVMGICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VM ICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>gb|AHA76964.1|</Hit_id>
+  <Hit_def>Uncharacterized protein yhaI [Bacillus subtilis PY79] &gt;gb|AIC39383.1| hypothetical protein BSUA_01094 [Bacillus subtilis subsp. subtilis str. JH642 substr. AG174] &gt;gb|AIC43615.1| yhaI [Bacillus subtilis subsp. subtilis str. AG1839] &gt;gb|AIX06749.1| hypothetical protein OB04_01084 [Bacillus subtilis] &gt;gb|AKD34389.1| hypothetical protein AW03_009940 [Bacillus subtilis HJ5] &gt;gb|AQR80949.1| hypothetical protein GP2222_10900 [Bacillus subtilis subsp. subtilis str. 168] &gt;gb|ARV97968.1| uncharacterized protein S101444_01119 [Bacillus subtilis subsp. subtilis] &gt;gb|EME07203.1| hypothetical protein BS732_1724 [Bacillus subtilis MB73/2] &gt;gb|TDO88284.1| uncharacterized protein DUF1878 [Bacillus sp. AtDRG31] &gt;gb|TQK00292.1| uncharacterized protein DUF1878 [Bacillus sp. SJZ110] &gt;gb|TWG59632.1| uncharacterized protein DUF1878 [Bacillus subtilis J23] &gt;gb|TWG64602.1| uncharacterized protein DUF1878 [Bacillus subtilis J24] &gt;gb|TWG72348.1| uncharacterized protein DUF1878 [Bacillus subtilis J25] &gt;gb|TWG77981.1| uncharacterized protein DUF1878 [Bacillus subtilis J26] &gt;gb|TWG81647.1| uncharacterized protein DUF1878 [Bacillus subtilis J27] &gt;gb|TWH26758.1| uncharacterized protein DUF1878 [Bacillus subtilis J22] &gt;emb|CCU57454.1| hypothetical protein BSUBE1_0823 [Bacillus subtilis E1] &gt;emb|CJR56518.1| Protein of uncharacterised function (DUF1878) [Streptococcus pneumoniae]</Hit_def>
+  <Hit_accession>AHA76964</Hit_accession>
+  <Hit_len>110</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>222.246</Hsp_bit-score>
+      <Hsp_score>565</Hsp_score>
+      <Hsp_evalue>2.36541e-72</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>110</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>110</Hsp_identity>
+      <Hsp_positive>110</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>ref|WP_019713827.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MCY9375783.1| YhaI family protein [Bacillus sp. T17B1] &gt;gb|MGG1246625.1| YhaI family protein [Bacillus spizizenii]</Hit_def>
+  <Hit_accession>WP_019713827</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>222.246</Hsp_bit-score>
+      <Hsp_score>565</Hsp_score>
+      <Hsp_evalue>2.69452e-72</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIKRLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYEELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRI+RLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLY+ELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>ref|WP_166853744.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MBY4603278.1| YhaI family protein [Bacillus sp. SPARC3] &gt;gb|MEC1547713.1| YhaI family protein [Bacillus rugosus] &gt;gb|MGG0776543.1| YhaI family protein [Bacillus rugosus] &gt;gb|MGY0432191.1| YhaI family protein [Bacillus rugosus] &gt;gb|NUF04499.1| YhaI family protein [Bacillus rugosus]</Hit_def>
+  <Hit_accession>WP_166853744</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>222.246</Hsp_bit-score>
+      <Hsp_score>565</Hsp_score>
+      <Hsp_evalue>2.72427e-72</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIKRLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICEELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRI+RLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRIC+ELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>ref|WP_014113234.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|AEP85947.1| YhaI [Bacillus spizizenii TU-B-10] &gt;gb|MCI4169052.1| YhaI family protein [Bacillus spizizenii] &gt;gb|MCY8452442.1| YhaI family protein [Bacillus spizizenii] &gt;gb|MCY8459107.1| YhaI family protein [Bacillus spizizenii] &gt;gb|MEC1434661.1| YhaI family protein [Bacillus spizizenii]</Hit_def>
+  <Hit_accession>WP_014113234</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>221.476</Hsp_bit-score>
+      <Hsp_score>563</Hsp_score>
+      <Hsp_evalue>4.17994e-72</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIKRLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICDELSEELAAQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRI+RLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRICDELSEELA QKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>emb|CAR1479629.1|</Hit_id>
+  <Hit_def>putative protein YhaI [Bacillus subtilis] &gt;emb|CAR1499702.1| putative protein YhaI [Bacillus subtilis]</Hit_def>
+  <Hit_accession>CAR1479629</Hit_accession>
+  <Hit_len>110</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>221.09</Hsp_bit-score>
+      <Hsp_score>562</Hsp_score>
+      <Hsp_evalue>6.08001e-72</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>110</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>110</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELTEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDEL+EELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>31</Hit_num>
+  <Hit_id>ref|WP_024712884.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus tequilensis] &gt;gb|MDR4434606.1| DUF1878 family protein [Bacillus tequilensis]</Hit_def>
+  <Hit_accession>WP_024712884</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>221.09</Hsp_bit-score>
+      <Hsp_score>562</Hsp_score>
+      <Hsp_evalue>7.64476e-72</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>110</Hsp_identity>
+      <Hsp_positive>110</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEEVMRICVELSEELAAQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VMRIC ELSEELA QKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>32</Hit_num>
+  <Hit_id>ref|WP_100275057.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus sp. SN1] &gt;gb|PJH95116.1| hypothetical protein CVV77_07945 [Bacillus sp. SN1]</Hit_def>
+  <Hit_accession>WP_100275057</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>220.705</Hsp_bit-score>
+      <Hsp_score>561</Hsp_score>
+      <Hsp_evalue>8.1652e-72</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGHYQELMEVFINIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQG YQELMEVFI+IMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>33</Hit_num>
+  <Hit_id>ref|WP_061188286.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus spizizenii] &gt;gb|KXJ32414.1| hypothetical protein AX282_11030 [Bacillus spizizenii]</Hit_def>
+  <Hit_accession>WP_061188286</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>220.32</Hsp_bit-score>
+      <Hsp_score>560</Hsp_score>
+      <Hsp_evalue>1.17296e-71</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIKRLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICDELSEELAAQKAQGFVTFDKLLALFAGQLNEKLDVHETIFSLYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRI+RLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRICDELSEELA QKAQGFVTFDKLLALFAGQLNEKLDVHETIF+LYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>34</Hit_num>
+  <Hit_id>gb|AOR97429.1|</Hit_id>
+  <Hit_def>uncharacterized protein BSBS38_01148 [Bacillus subtilis] &gt;gb|ARW30736.1| uncharacterized protein S101441_01186 [Bacillus subtilis subsp. subtilis] &gt;dbj|GAK79826.1| hypothetical protein BSMD_017340 [Bacillus subtilis Miyagi-4] &gt;gb|ASB69033.1| uncharacterized protein S100333_01139 [Bacillus subtilis subsp. subtilis] &gt;gb|POD83018.1| uncharacterized protein S101384_04148 [Bacillus subtilis subsp. subtilis]</Hit_def>
+  <Hit_accession>AOR97429</Hit_accession>
+  <Hit_len>110</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>220.32</Hsp_bit-score>
+      <Hsp_score>560</Hsp_score>
+      <Hsp_evalue>1.31105e-71</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>110</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDHRIERLEYYIQLLVKTVDMDRYPFYGLLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDHRIERLEYYIQLLVKTVDMDRYPFY LLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>35</Hit_num>
+  <Hit_id>ref|WP_268455177.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus spizizenii] &gt;gb|MCY7865820.1| YhaI family protein [Bacillus spizizenii] &gt;gb|MEC1528175.1| YhaI family protein [Bacillus spizizenii]</Hit_def>
+  <Hit_accession>WP_268455177</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>220.32</Hsp_bit-score>
+      <Hsp_score>560</Hsp_score>
+      <Hsp_evalue>1.3381e-71</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIKRLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICDELSEELAAQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQDLMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRI+RLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRICDELSEELA QKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQ+LMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>36</Hit_num>
+  <Hit_id>emb|CAM3376690.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus inaquosorum]</Hit_def>
+  <Hit_accession>CAM3376690</Hit_accession>
+  <Hit_len>110</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>219.935</Hsp_bit-score>
+      <Hsp_score>559</Hsp_score>
+      <Hsp_evalue>1.90418e-71</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>110</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>37</Hit_num>
+  <Hit_id>ref|WP_167872002.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus tequilensis] &gt;gb|QIW79246.1| YhaI family protein [Bacillus tequilensis]</Hit_def>
+  <Hit_accession>WP_167872002</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>219.55</Hsp_bit-score>
+      <Hsp_score>558</Hsp_score>
+      <Hsp_evalue>2.76131e-71</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>110</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDKYPFYALLIDKGLSKEEGEEVMRICVELSEELAAQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMD+YPFYALLIDKGLSKEEGE VMRIC ELSEELA QKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>38</Hit_num>
+  <Hit_id>ref|WP_174228429.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus tequilensis] &gt;gb|NTU26906.1| YhaI family protein [Bacillus tequilensis] &gt;gb|XUW68396.1| YhaI family protein [Bacillus tequilensis]</Hit_def>
+  <Hit_accession>WP_174228429</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>219.55</Hsp_bit-score>
+      <Hsp_score>558</Hsp_score>
+      <Hsp_evalue>2.91709e-71</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>110</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRVERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEEVMRICVELSEELAAQKAQGFVTFDRLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHR+ERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VMRIC ELSEELA QKAQGFVTFD+LLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>39</Hit_num>
+  <Hit_id>ref|WP_162102071.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|KAF1680329.1| hypothetical protein BTW01_05805 [Bacillus sp. SKDU12] &gt;gb|MGF7533854.1| YhaI family protein [Bacillus mexicanus]</Hit_def>
+  <Hit_accession>WP_162102071</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>219.164</Hsp_bit-score>
+      <Hsp_score>557</Hsp_score>
+      <Hsp_evalue>3.92338e-71</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>110</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEEVLKICDELSEELAAQKAQGFITFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEAFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE V++ICDELSEELA QKAQGF+TFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELME FIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>40</Hit_num>
+  <Hit_id>ref|WP_472973610.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus sp. VA13] &gt;gb|MHI7500813.1| YhaI family protein [Bacillus sp. VA13]</Hit_def>
+  <Hit_accession>WP_472973610</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>218.779</Hsp_bit-score>
+      <Hsp_score>556</Hsp_score>
+      <Hsp_evalue>4.94046e-71</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>110</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIKRLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICDELSGELAAQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRI+RLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRICDELS ELA QKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>41</Hit_num>
+  <Hit_id>gb|QHM16294.1|</Hit_id>
+  <Hit_def>hypothetical protein C7M29_03999 [Bacillus subtilis]</Hit_def>
+  <Hit_accession>QHM16294</Hit_accession>
+  <Hit_len>110</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>218.394</Hsp_bit-score>
+      <Hsp_score>555</Hsp_score>
+      <Hsp_evalue>6.5828e-71</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>110</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEAFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELME FIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>42</Hit_num>
+  <Hit_id>ref|WP_087991240.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MGM0949138.1| YhaI family protein [Bacillota bacterium] &gt;gb|MFH0344995.1| YhaI family protein [Bacillus vallismortis] &gt;gb|MFT4401583.1| YhaI family protein [Bacillus sp. SW14] &gt;gb|MGM1011959.1| YhaI family protein [Bacillota bacterium] &gt;gb|MHG0250253.1| YhaI family protein [Bacillus sp. 11C]</Hit_def>
+  <Hit_accession>WP_087991240</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>217.624</Hsp_bit-score>
+      <Hsp_score>553</Hsp_score>
+      <Hsp_evalue>1.51356e-70</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>110</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICDELSDELAAQKAQGFVTFDKLLALFAGQLNEKLDVHETIFSLYEQGLYQELMEVFIGIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRICDELS+ELA QKAQGFVTFDKLLALFAGQLNEKLDVHETIF+LYEQGLYQELMEVFI IMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>43</Hit_num>
+  <Hit_id>gb|KFK79854.1|</Hit_id>
+  <Hit_def>hypothetical protein DJ97_3677 [Bacillus spizizenii] &gt;emb|CAM3196599.1| YhaI family protein [Bacillus spizizenii] &gt;emb|CAM4077923.1| YhaI family protein [Bacillus spizizenii] &gt;emb|SPT97818.1| YhaI [Bacillus spizizenii]</Hit_def>
+  <Hit_accession>KFK79854</Hit_accession>
+  <Hit_len>110</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>217.624</Hsp_bit-score>
+      <Hsp_score>553</Hsp_score>
+      <Hsp_evalue>1.67349e-70</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>110</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDHRIKRLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDHRI+RLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>44</Hit_num>
+  <Hit_id>ref|WP_458867630.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MHA6488233.1| YhaI family protein [Bacillus cabrialesii] &gt;gb|MHF2307663.1| YhaI family protein [Bacillus stercoris]</Hit_def>
+  <Hit_accession>WP_458867630</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>217.624</Hsp_bit-score>
+      <Hsp_score>553</Hsp_score>
+      <Hsp_evalue>1.68915e-70</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>110</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVIRICVELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIGIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE V+RIC ELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFI IMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>45</Hit_num>
+  <Hit_id>ref|WP_064813526.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MBU2660733.1| YhaI family protein [Bacillus cabrialesii] &gt;gb|MDO8224324.1| YhaI family protein [Bacillus cabrialesii subsp. tritici] &gt;gb|MDU0156897.1| YhaI family protein [Bacillus cabrialesii] &gt;gb|MER0468512.1| YhaI family protein [Bacillus cabrialesii subsp. cabrialesii] &gt;gb|MGC2892206.1| YhaI family protein [Bacillus cabrialesii subsp. cabrialesii]</Hit_def>
+  <Hit_accession>WP_064813526</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>217.238</Hsp_bit-score>
+      <Hsp_score>552</Hsp_score>
+      <Hsp_evalue>1.94822e-70</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVMRICVELSEELAAQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIGIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE VMRIC ELSEELA QKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFI IMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>46</Hit_num>
+  <Hit_id>gb|XVK84357.1|</Hit_id>
+  <Hit_def>DUF1878 family protein [Bacillus stercoris]</Hit_def>
+  <Hit_accession>XVK84357</Hit_accession>
+  <Hit_len>110</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>216.853</Hsp_bit-score>
+      <Hsp_score>551</Hsp_score>
+      <Hsp_evalue>3.49157e-70</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>110</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEKVMGICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VM ICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>47</Hit_num>
+  <Hit_id>gb|MDZ5719675.1|</Hit_id>
+  <Hit_def>YhaI family protein [Bacillus sp. X(2023)]</Hit_def>
+  <Hit_accession>MDZ5719675</Hit_accession>
+  <Hit_len>110</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>216.468</Hsp_bit-score>
+      <Hsp_score>550</Hsp_score>
+      <Hsp_evalue>4.30126e-70</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>110</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEEVMGICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGE VM ICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>48</Hit_num>
+  <Hit_id>ref|WP_010333592.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MCY9183541.1| YhaI family protein [Bacillus halotolerans] &gt;gb|MCY9202133.1| YhaI family protein [Bacillus halotolerans] &gt;gb|MDR4227004.1| DUF1878 family protein [Bacillus mojavensis] &gt;gb|MEC3587664.1| YhaI family protein [Bacillus mojavensis] &gt;gb|MEC3759597.1| YhaI family protein [Bacillus halotolerans]</Hit_def>
+  <Hit_accession>WP_010333592</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>216.468</Hsp_bit-score>
+      <Hsp_score>550</Hsp_score>
+      <Hsp_evalue>4.48665e-70</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVVRICGELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYKELMEVFIDIIRHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE V+RIC ELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLY+ELMEVFIDI++HFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>49</Hit_num>
+  <Hit_id>ref|WP_010329246.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MBG9768517.1| hypothetical protein [Bacillus vallismortis] &gt;gb|MCI3984469.1| YhaI family protein [Bacillus vallismortis] &gt;gb|MCI4136004.1| YhaI family protein [Bacillus vallismortis] &gt;gb|MCY7893159.1| YhaI family protein [Bacillus vallismortis] &gt;gb|MCY7916632.1| YhaI family protein [Bacillus vallismortis]</Hit_def>
+  <Hit_accession>WP_010329246</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>216.083</Hsp_bit-score>
+      <Hsp_score>549</Hsp_score>
+      <Hsp_evalue>6.95979e-70</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVLRICVELSEELAAQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIGIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE V+RIC ELSEELA QKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFI IMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>50</Hit_num>
+  <Hit_id>ref|WP_039073439.1|</Hit_id>
+  <Hit_def>MULTISPECIES: YhaI family protein [Bacillus] &gt;gb|MCO4851439.1| DUF1878 family protein [Bacillus vallismortis] &gt;gb|PJY99857.1| DUF1878 domain-containing protein [Bacillus vallismortis]</Hit_def>
+  <Hit_accession>WP_039073439</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>215.698</Hsp_bit-score>
+      <Hsp_score>548</Hsp_score>
+      <Hsp_evalue>9.05732e-70</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSKEEGEAVMRICDELSEELATQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIDIMKHFD</Hsp_qseq>
+      <Hsp_hseq>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLSREEGEEVIRICVELSEELAAQKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFIGIMKHFD</Hsp_hseq>
+      <Hsp_midline>MDSMDHRIERLEYYIQLLVKTVDMDRYPFYALLIDKGLS+EEGE V+RIC ELSEELA QKAQGFVTFDKLLALFAGQLNEKLDVHETIFALYEQGLYQELMEVFI IMKHFD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>1092945962</Statistics_db-num>
+      <Statistics_db-len>1977841951</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
